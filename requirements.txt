@@ -1,0 +1,5 @@
+pandas>=2.0.0
+pyarrow>=12.0.0
+google-genai>=0.1.0       # or openai / groq depending on your choice of API provider
+tqdm>=4.65.0
+python-dotenv>=1.0.0      # for managing API credentials securely
